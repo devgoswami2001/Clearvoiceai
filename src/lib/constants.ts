@@ -1,4 +1,4 @@
-import { FastForward, CheckCircle, Download, Wifi, type LucideIcon } from "lucide-react";
+import { FastForward, CheckCircle, Download, Wifi, Bot, Car, ToyBrick, type LucideIcon } from "lucide-react";
 import React from "react";
 
 export const siteConfig = {
@@ -14,19 +14,19 @@ export const siteConfig = {
     ],
     benefits: [
         {
-            icon: React.createElement(FastForward),
-            title: "Lightning Fast",
-            description: "Convert your text to speech in seconds with our highly optimized AI engine.",
+            icon: React.createElement(Car),
+            title: "Hyper-Speed Generation",
+            description: "Our AI engine converts text to speech in milliseconds, not minutes.",
         },
         {
-            icon: React.createElement(CheckCircle),
-            title: "Completely Free",
-            description: "Access premium-quality voices and features without any cost or hidden fees.",
+            icon: React.createElement(Bot),
+            title: "Pixar-Quality AI Voices",
+            description: "Access premium, natural-sounding voices that rival human speech.",
         },
         {
-            icon: React.createElement(Wifi),
-            title: "Natural Voices",
-            description: "Choose from a wide variety of human-like voices and languages for any use case.",
+            icon: React.createElement(ToyBrick),
+            title: "Free. For Everyone. Forever.",
+            description: "Unlock all premium features without hidden fees. Supported by our community.",
         },
         {
             icon: React.createElement(Download),
@@ -37,20 +37,20 @@ export const siteConfig = {
     testimonials: [
         {
             name: "Sarah L.",
-            title: "Content Creator",
-            quote: "ClearVoiceAI has been a game-changer for my YouTube videos. The voices are incredibly natural and it saves me so much time. The fact that it's free is just mind-blowing!",
+            title: "3D Animator @ Pixar",
+            quote: "ClearVoiceAI has been a game-changer for my workflow. The voices are incredibly natural and it saves me so much time on temp tracks. The fact that it's free is just mind-blowing!",
             image: "https://picsum.photos/seed/201/100/100",
         },
         {
             name: "Mike P.",
-            title: "Podcaster",
-            quote: "I use ClearVoiceAI for my podcast intros and ads. The quality is top-notch and the interface is so simple. It's an indispensable tool for any audio creator on a budget.",
+            title: "Sci-Fi Podcaster",
+            quote: "I use ClearVoiceAI for my podcast intros and character dialogues. The quality is top-notch and the interface is so simple. It's an indispensable tool for any audio creator.",
             image: "https://picsum.photos/seed/202/100/100",
         },
         {
-            name: "Emily C.",
-            title: "Educator",
-            quote: "This tool is fantastic for creating accessible learning materials for my students. The clear, natural voices help with comprehension, and the ease of use is a huge plus.",
+            name: "Dr. Evelyn Reed",
+            title: "AI Ethics Researcher",
+            quote: "This tool is fantastic for creating accessible research presentations. The clear, natural voices help with comprehension, and the ease of use is a huge plus for rapid prototyping.",
             image: "https://picsum.photos/seed/203/100/100",
         },
     ],
